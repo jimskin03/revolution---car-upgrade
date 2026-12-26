@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --ink: #0b0f13;
+  --panel: #141b21;
+  --panel2: #1a232c;
+  --line: #2c3944;
+  --paper: #e8e2d4;
+  --muted: #9aa7b0;
+  --amber: #e09a2e;
+  --amber2: #ffb84d;
+  --frost: #a8c8d8;
+  --red: #d95f43;
+  --green: #7fb069;
+  --safe-area-inset-top: env(safe-area-inset-top, 0px);
+}
+
+html, body {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+}
+
+.font-cond {
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+.font-mono2 {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.45s ease both;
+}
+
+@keyframes dangerPulse {
+  0%, 100% {
+    border-color: rgba(217, 95, 67, 0.4);
+    box-shadow: none;
+  }
+  50% {
+    border-color: rgba(217, 95, 67, 1);
+    box-shadow: 0 0 8px rgba(217, 95, 67, 0.45);
+  }
+}
+
+.danger-pulse {
+  animation: dangerPulse 1.15s ease-in-out infinite;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(18px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+.slide-in {
+  animation: slideIn 0.22s ease both;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.toast-in {
+  animation: toastIn 0.28s ease both;
+}
+
+input[type='range'].hud-vol {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 99px;
+  background: #2c3944;
+  outline: none;
+}
+
+input[type='range'].hud-vol::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 99px;
+  background: var(--amber);
+  cursor: pointer;
+}
+
+.frost-vignette {
+  background: radial-gradient(
+    ellipse 84% 78% at 50% 50%,
+    rgba(16, 28, 42, 0) 56%,
+    rgba(154, 188, 214, 0.14) 84%,
+    rgba(204, 226, 242, 0.28) 100%
+  );
+  box-shadow: inset 0 0 64px rgba(176, 208, 232, 0.18);
+}
+
+@keyframes turbulencePulse {
+  0%, 100% {
+    opacity: 0.26;
+  }
+  50% {
+    opacity: 0.76;
+  }
+}
+
+.turbulence-pulse {
+  background: radial-gradient(
+    ellipse 80% 74% at 50% 50%,
+    rgba(180, 32, 24, 0) 58%,
+    rgba(217, 68, 46, 0.26) 86%,
+    rgba(220, 52, 36, 0.52) 100%
+  );
+  box-shadow: inset 0 0 88px rgba(217, 68, 46, 0.38);
+  animation: turbulencePulse 1.05s ease-in-out infinite;
+}

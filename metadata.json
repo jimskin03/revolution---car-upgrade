@@ -1,0 +1,6 @@
+{
+  "name": "The Last Meridian — World Graphics Edition",
+  "description": "An upgraded 3D Snowpiercer-inspired survival train voyage across seven frozen continents with physically based terrain, dynamic atmospheric scattering, volumetric auroras, and high-detail procedural ruins and landmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
